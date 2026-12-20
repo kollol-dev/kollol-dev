@@ -1,7 +1,7 @@
 [![](https://visitcount.itsvg.in/api?id=kollol.dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <p align="center">
-  <a href="https://github.com/kollol-dev"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Kollol%20Chakraborty&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Senior%20Software%20Engineer%20%C2%B7%20Applied%20AI%20AI%20Solutions%20&descSize=24&descAlignY=64" width="100%" alt="Kollol Chakraborty, Senior Software Engineer & Applied AI Engineer" /></a>
+  <a href="https://github.com/kollol-dev"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Kollol%20Chakraborty&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Senior%20Software%20Engineer%20%C2%B7%20Applied%20AI%20Solutions%20&descSize=24&descAlignY=64" width="100%" alt="Kollol Chakraborty, Senior Software Engineer & Applied AI Engineer" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+A+Geek+with+a+Vision+driven+by+Curiosity.;%3E+now:+Trusted+Data+Sharing+and+Interoperability.;%3E+into:+Distrubuted+AI+Solutions." width="100%" alt="Your typing lines" />
 </p>
 
