@@ -13,7 +13,7 @@ me = {
     "based":    "Manchester / United Kingdom",
     "was":      "Software Engineer @ Dorik",
     "degree":   "Bachelor in Computer Science",
-    "learning": "what you are learning",
+    <!-- "learning": "what you are learning", -->
     "speaks":   ["English C1", "Bengali C2"],
     "pronouns": "he/him",
 }
