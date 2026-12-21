@@ -1,57 +1,44 @@
-[![](https://visitcount.itsvg.in/api?id=kollol.dev&icon=0&color=0)](https://visitcount.itsvg.in)
+# Kollol Chakraborty
 
-<p align="center">
-  <a href="https://github.com/kollol-dev"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Kollol%20Chakraborty&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Senior%20Software%20Engineer%20%C2%B7%20Applied%20AI%20Solutions%20&descSize=24&descAlignY=64" width="100%" alt="Kollol Chakraborty, Senior Software Engineer & Applied AI Engineer" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+A+Geek+with+a+Vision+driven+by+Curiosity.;%3E+now:+Trusted+Data+Sharing+and+Interoperability.;%3E+into:+Distrubuted+AI+Solutions." width="100%" alt="Your typing lines" />
-</p>
+**Senior Software Engineer · Applied AI & Semantic Web**
 
-## 🧬 about
+I’ve spent 10 years building software, from a live bus map for my university to a platform for researchers working with disaster data. These days I work on two related questions. How do you make data from different organisations usable together? And when software ranks or summarises that data, how can someone trace the result back to its sources?
 
-```python
-me = {
-    "does":     "More than my job title",
-    "based":    "Manchester / United Kingdom",
-    "was":      "Software Engineer @ Dorik",
-    "degree":   "Bachelor in Computer Science",
-    "speaks":   ["English C1", "Bengali C2"],
-    "pronouns": "he/him",
-}
-```
+[LinkedIn](https://www.linkedin.com/in/kollol-dev) · [Email](mailto:kollol.work@gmail.com)
 
-<p align="center">
-    <a href="https://linkedin.com/in/kollol-dev" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://x.com/kollolc_" target="_blank">
-        <img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" />
-    </a>
-    <a href="https://facebook.com/kollolc" target="_blank">
-        <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" />
-    </a>
-</p>
+## Engineering work
 
-----
+**Technovative Solutions · Senior Software Engineer · 2023–present**
 
-</br>
+I built a platform that brings historical disaster records and incoming geospatial data into one database. An upload can be as large as 500 MB, so I stream files to cloud storage and queue decompression separately. Python and GDAL handle the geospatial transformations. On the other side of the pipeline, I connected the database to a virtual knowledge graph and built a query builder so researchers can explore relationships without writing SPARQL by hand.
 
-<p align="center">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+For Climate-Adapt4EOSC, I lead development of a pipeline that brings climate data from different sources together. I presented that work to our project partners at the Manchester General Assembly. [Project field report](https://technovativesolutions.co.uk/blog/news-8/climate-adapt4eosc-4th-general-assembly-manchester-159)
 
-## 🧰 stack
+**Dorik · Software Engineer · 2022–2023**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
-</p>
+I built the parts of a website builder that publishers use after their site goes live, including RSS feeds, sitemaps, membership management and client billing. Behind those features I worked on Node.js and MongoDB APIs and introduced Elasticsearch, cutting search query time by 30–35%.
 
-<p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
+**Earlier work · Appifylab and Syntaxive · 2019–2022**
 
-<p align="center">
-  <a href="mailto:kollol.work@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
-</p>
+At Appifylab I built APIs shared by mobile apps and websites. At Syntaxive I developed real-time chat with Socket.IO and tuned MySQL queries for web applications built with Nuxt and AdonisJS.
 
-## 📊 GitHub activity
+## Selected public projects
 
-![Six-month contribution calendar and featured repositories](./github-metrics.svg)
+### CraftPeep
 
-[Craftpeep](https://github.com/kollol-dev/craftpeep) · [FastAPI + MongoDB Docker boilerplate](https://github.com/kollol-dev/FastAPI-MongoDB-Docker-Boilerplate)
+I built a local-first macOS reader for following technology and AI news. When several outlets cover one story, CraftPeep groups their reports, keeps each source visible and explains why the story ranks where it does. The reader works offline. I’m also developing optional model-generated summaries and daily briefings. Those integrations are implemented and still awaiting live-model validation. [Explore CraftPeep](https://github.com/kollol-dev/craftpeep)
+
+### Interactive 3D portfolio
+
+I paired a scroll-driven 3D scene with a portfolio you can read in plain HTML. As you move through the page, a character presents an object for each chapter. The scene, text and search all draw from the same content file, so editing a project updates every place it appears. Built with Next.js, TypeScript and React Three Fiber. [Explore the implementation](https://github.com/kollol-dev/portfolio)
+
+### Leading University Bus Tracker
+
+I built this live map so students could check where the university bus was. A Node.js server pushes location updates over Socket.IO, and a Google Maps view shows the vehicle moving without a page refresh. [Explore the bus tracker](https://github.com/kollol-dev/LUBusTracker)
+
+<details>
+<summary>GitHub activity</summary>
+
+![Six-month contribution calendar and featured public repositories](./github-metrics.svg)
+
+</details>
