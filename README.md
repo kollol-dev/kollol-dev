@@ -14,7 +14,7 @@ Researchers need to explore current geospatial observations alongside historical
 
 ### Connecting European research data spaces
 
-**CDIF4EOSC** · ESOC Node and EU Dataspaces complint SIMPL-Open Pipeline development lead.
+ESOC Node and EU Dataspaces complint SIMPL-Open Pipeline.
 
 
 ## Selected builds
