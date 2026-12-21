@@ -22,8 +22,8 @@ jobs:
           user: kollol-dev
           filename: github-metrics.svg
           base: ''
-          plugin_languages: yes
-          plugin_languages_limit: 6
+          plugin_repositories: yes
+          plugin_repositories_featured: craftpeep, FastAPI-MongoDB-Docker-Boilerplate
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugins_errors_fatal: yes

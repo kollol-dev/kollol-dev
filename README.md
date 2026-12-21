@@ -52,4 +52,6 @@ me = {
 
 ## 📊 GitHub activity
 
-![Most-used languages across my public repositories and a six-month contribution calendar](./github-metrics.svg)
+![Six-month contribution calendar and featured repositories](./github-metrics.svg)
+
+[Craftpeep](https://github.com/kollol-dev/craftpeep) · [FastAPI + MongoDB Docker boilerplate](https://github.com/kollol-dev/FastAPI-MongoDB-Docker-Boilerplate)
