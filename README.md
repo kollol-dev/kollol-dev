@@ -2,17 +2,7 @@
 
 <img src="./assets/typing.svg" width="540" alt="A Geek with a Vision driven by Curiosity. Now: Trusted Data Sharing and Interoperability. Into: Distributed AI Solutions. I build tools for asking better questions of data." />
 
-I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. Lately I’ve been working on knowledge graphs for climate data and a news reader that shows where each story came from.
-
 ## Featured work
-
-### Connecting European research data spaces
-
-**CDIF4EOSC** · Pipeline development lead
-
-I lead development of the **Simpl-Open ingestion pipeline** for CDIF4EOSC. I’m building it to meet interoperability requirements for European Open Science Cloud (EOSC) Nodes and Common European Data Spaces, so research teams can discover and reuse datasets across organisations.
-
-### Making disaster data queryable
 
 **Technovative Solutions** · Senior Software Engineer · 2023–present
 
@@ -22,7 +12,10 @@ Researchers need to explore current geospatial observations alongside historical
 | :--- | :--- | :--- |
 | Stream files up to **500 MB** to cloud storage. | Queue decompression and process GIS data with **Python and GDAL**. | Query the records through an **ontology-backed knowledge graph**. |
 
-I also lead pipeline development for **Climate-Adapt4EOSC**, bringing climate data from different organisations together. I presented the work at our Manchester General Assembly.
+### Connecting European research data spaces
+
+**CDIF4EOSC** · ESOC Node and EU Dataspaces complint SIMPL-Open Pipeline development lead.
+
 
 ## Selected builds
 
