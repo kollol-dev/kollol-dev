@@ -50,17 +50,6 @@ me = {
   <a href="mailto:kollol.work@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
 </p>
 
+## 📊 GitHub activity
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kollol-dev&theme=dark&no-frame=false&no-bg=true&margin-w=4)
-
-## 🏆 View my stats on Github:
-
-[![Kollol Chakraborty](https://github-readme-stats.vercel.app/api?username=kollol-dev&count_private=true&show_icons=true&include_all_commits=true&theme=nightowl)]()
-
-[![Langguages](https://github-readme-stats.vercel.app/api/top-langs/?username=kollol-dev&hide=stylus,java&langs_count=10&theme=nightowl)]()
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=kollol-dev&theme=vue-dark&hide_border=false)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=kollol-dev&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![Most-used languages across my public repositories and a six-month contribution calendar](./github-metrics.svg)
