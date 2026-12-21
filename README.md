@@ -86,10 +86,8 @@ A live map I built so students could see where their bus was. The server pushes 
 
 ![Five most common primary languages by number of public, non-fork repositories](./assets/languages.svg)
 
-
 <details>
 <summary>Six-month calendar and featured repositories</summary>
-
 
 ![Six-month contribution calendar and featured public repositories](./github-metrics.svg)
 
