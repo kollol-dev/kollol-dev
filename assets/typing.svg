@@ -1,14 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 40" role="img" aria-labelledby="title">
-  <title id="title">I build tools for asking better questions of data.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 108" role="img" aria-labelledby="title">
+  <title id="title">&gt; A Geek with a Vision driven by Curiosity. &gt; now: Trusted Data Sharing and Interoperability. &gt; into: Distributed AI Solutions. I build tools for asking better questions of data.</title>
   <style>
     text { fill: #713a59; }
     @media (prefers-color-scheme: dark) { text { fill: #ffc3b2; } }
-    @keyframes type { from { width: 0; } to { width: 500px; } }
+    @keyframes type { from { width: 0; } }
     @media (prefers-reduced-motion: no-preference) {
-      .reveal { animation: type 2.8s steps(50, end) both; }
+      .reveal { animation: type 1s var(--steps) var(--delay) backwards; }
     }
   </style>
-  <defs><clipPath id="line"><rect class="reveal" width="500" height="40"/></clipPath></defs>
-  <text y="27" font-family="ui-monospace,Menlo,monospace" font-size="17"
-        textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">I build tools for asking better questions of data.</text>
+  <defs>
+    <clipPath id="line0"><rect class="reveal" width="430" height="108" style="--steps:steps(43,end);--delay:0.00s"/></clipPath>
+    <clipPath id="line1"><rect class="reveal" width="490" height="108" style="--steps:steps(49,end);--delay:1.05s"/></clipPath>
+    <clipPath id="line2"><rect class="reveal" width="330" height="108" style="--steps:steps(33,end);--delay:2.10s"/></clipPath>
+    <clipPath id="line3"><rect class="reveal" width="500" height="108" style="--steps:steps(50,end);--delay:3.15s"/></clipPath>
+  </defs>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="17">
+    <text y="21" textLength="430" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">&gt; A Geek with a Vision driven by Curiosity.</text>
+    <text y="46" textLength="490" lengthAdjust="spacingAndGlyphs" clip-path="url(#line1)">&gt; now: Trusted Data Sharing and Interoperability.</text>
+    <text y="71" textLength="330" lengthAdjust="spacingAndGlyphs" clip-path="url(#line2)">&gt; into: Distributed AI Solutions.</text>
+    <text y="96" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#line3)">I build tools for asking better questions of data.</text>
+  </g>
 </svg>

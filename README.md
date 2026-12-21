@@ -1,10 +1,16 @@
 <h1><img src="./assets/profile.svg" width="100%" alt="Kollol Chakraborty · Senior Software Engineer · Applied AI &amp; Semantic Web" /></h1>
 
-<img src="./assets/typing.svg" width="540" alt="I build tools for asking better questions of data." />
+<img src="./assets/typing.svg" width="540" alt="A Geek with a Vision driven by Curiosity. Now: Trusted Data Sharing and Interoperability. Into: Distributed AI Solutions. I build tools for asking better questions of data." />
 
 I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. Lately I’ve been working on knowledge graphs for climate data and a news reader that shows where each story came from.
 
 ## Featured work
+
+### Connecting European research data spaces
+
+**CDIF4EOSC** · Pipeline development lead
+
+I lead development of the **Simpl-Open ingestion pipeline** for CDIF4EOSC. I’m building it to meet interoperability requirements for European Open Science Cloud (EOSC) Nodes and Common European Data Spaces, so research teams can discover and reuse datasets across organisations.
 
 ### Making disaster data queryable
 
@@ -16,7 +22,7 @@ Researchers need to explore current geospatial observations alongside historical
 | :--- | :--- | :--- |
 | Stream files up to **500 MB** to cloud storage. | Queue decompression and process GIS data with **Python and GDAL**. | Query the records through an **ontology-backed knowledge graph**. |
 
-I also lead pipeline development for **Climate-Adapt4EOSC**, bringing climate data from different organisations together. I presented the work at our Manchester General Assembly. [Read the project field report](https://technovativesolutions.co.uk/blog/news-8/climate-adapt4eosc-4th-general-assembly-manchester-159)
+I also lead pipeline development for **Climate-Adapt4EOSC**, bringing climate data from different organisations together. I presented the work at our Manchester General Assembly.
 
 ## Selected builds
 
@@ -27,12 +33,16 @@ I also lead pipeline development for **Climate-Adapt4EOSC**, bringing climate da
 
 An offline news reader that groups coverage of the same story, preserves each source and shows why a story ranks highly. I’ve implemented optional AI briefings. Live-model validation is next.
 
+[![Latest CraftPeep commit](https://img.shields.io/github/last-commit/kollol-dev/craftpeep?label=CraftPeep%20last%20commit&color=166960)](https://github.com/kollol-dev/craftpeep/commits)
+
 </td></tr>
 <tr><td><a href="https://github.com/kollol-dev/portfolio"><img src="./assets/scene.svg" width="128" alt="3D portfolio repository" /></a></td><td>
 
 **[Interactive 3D portfolio](https://github.com/kollol-dev/portfolio)** · TypeScript / React Three Fiber
 
 A character hands the visitor an object for each chapter of my career. One content file drives the 3D scene, the accessible HTML and the site search.
+
+[![Portfolio stars](https://img.shields.io/github/stars/kollol-dev/portfolio?label=Portfolio%20stars&color=874865)](https://github.com/kollol-dev/portfolio/stargazers)
 
 </td></tr>
 <tr><td><a href="https://github.com/kollol-dev/LUBusTracker"><img src="./assets/map.svg" width="128" alt="Bus tracker repository" /></a></td><td>
@@ -54,7 +64,7 @@ A live map I built so students could see where their bus was. The server pushes 
 
 ## Technology stack
 
-![Python, TypeScript, Swift, Node.js, React, PostgreSQL, MongoDB and Docker](https://skillicons.dev/icons?i=py,ts,swift,nodejs,react,postgres,mongodb,docker&perline=8)
+![Python, TypeScript, JavaScript, Swift, React, Next.js, Vue, Nuxt, Three.js, Node.js, FastAPI, GraphQL, PostgreSQL, MySQL, MongoDB, Elasticsearch, Docker, AWS, Git and GitHub Actions](https://skillicons.dev/icons?i=py,ts,js,swift,react,nextjs,vue,nuxtjs,threejs,nodejs,fastapi,graphql,postgres,mysql,mongodb,elasticsearch,docker,aws,git,githubactions&perline=10)
 
 | Where I use it | Technologies |
 | :--- | :--- |
@@ -68,7 +78,7 @@ A live map I built so students could see where their bus was. The server pushes 
 
 > If you’re trying to make different datasets work together, or figuring out where AI fits in a product, I’d love to hear what you’re building.
 >
-> **[Email me at kollol.work@gmail.com](mailto:kollol.work@gmail.com)** · [Find me on LinkedIn](https://www.linkedin.com/in/kollol-dev)
+> [![Message me on LinkedIn](https://img.shields.io/badge/LinkedIn-Message%20me-246b70?style=flat-square)](https://www.linkedin.com/in/kollol-dev)
 
 ## GitHub activity
 
@@ -76,7 +86,6 @@ A live map I built so students could see where their bus was. The server pushes 
 
 ![Five most common primary languages by number of public, non-fork repositories](./assets/languages.svg)
 
-[![Latest CraftPeep commit](https://img.shields.io/github/last-commit/kollol-dev/craftpeep?label=CraftPeep%20last%20commit&color=166960)](https://github.com/kollol-dev/craftpeep/commits) · [![Portfolio stars](https://img.shields.io/github/stars/kollol-dev/portfolio?label=Portfolio%20stars&color=874865)](https://github.com/kollol-dev/portfolio/stargazers)
 
 <details>
 <summary>Six-month calendar and featured repositories</summary>
