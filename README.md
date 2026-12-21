@@ -1,57 +1,87 @@
-[![](https://visitcount.itsvg.in/api?id=kollol.dev&icon=0&color=0)](https://visitcount.itsvg.in)
+<h1><img src="./assets/profile.svg" width="100%" alt="Kollol Chakraborty · Senior Software Engineer · Applied AI &amp; Semantic Web" /></h1>
 
-<p align="center">
-  <a href="https://github.com/kollol-dev"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Kollol%20Chakraborty&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Senior%20Software%20Engineer%20%C2%B7%20Applied%20AI%20Solutions%20&descSize=24&descAlignY=64" width="100%" alt="Kollol Chakraborty, Senior Software Engineer & Applied AI Engineer" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+A+Geek+with+a+Vision+driven+by+Curiosity.;%3E+now:+Trusted+Data+Sharing+and+Interoperability.;%3E+into:+Distrubuted+AI+Solutions." width="100%" alt="Your typing lines" />
-</p>
+<img src="./assets/typing.svg" width="100%" alt="A Geek with a Vision driven by Curiosity. Now: Trusted Data Sharing and Interoperability. Into: Distributed AI Solutions. I build tools for asking better questions of data." />
 
-## 🧬 about
+## Featured work
 
-```python
-me = {
-    "does":     "More than my job title",
-    "based":    "Manchester / United Kingdom",
-    "was":      "Software Engineer @ Dorik",
-    "degree":   "Bachelor in Computer Science",
-    "speaks":   ["English C1", "Bengali C2"],
-    "pronouns": "he/him",
-}
-```
+**Technovative Solutions** · Senior Software Engineer · 2023–present
 
-<p align="center">
-    <a href="https://linkedin.com/in/kollol-dev" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://x.com/kollolc_" target="_blank">
-        <img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" />
-    </a>
-    <a href="https://facebook.com/kollolc" target="_blank">
-        <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" />
-    </a>
-</p>
+Researchers need to explore current geospatial observations alongside historical disaster records. I built the platform that brings both into one database, then connected it to a virtual knowledge graph. A query builder lets researchers follow relationships without having to write SPARQL.
 
-----
+| Ingest | Transform | Explore |
+| :--- | :--- | :--- |
+| Stream files up to **500 MB** to cloud storage. | Queue decompression and process GIS data with **Python and GDAL**. | Query the records through an **ontology-backed knowledge graph**. |
 
-</br>
+### Connecting European research data spaces
 
-<p align="center">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+ESOC Node and EU Dataspaces complint SIMPL-Open Pipeline.
 
-## 🧰 stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
-</p>
+## Selected builds
 
-<p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
+<table>
+<tr><td><a href="https://github.com/kollol-dev/craftpeep"><img src="./assets/reader.svg" width="128" alt="CraftPeep repository" /></a></td><td>
 
-<p align="center">
-  <a href="mailto:kollol.work@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
-</p>
+**[CraftPeep](https://github.com/kollol-dev/craftpeep)** · Swift / macOS
 
-## 📊 GitHub activity
+An offline news reader that groups coverage of the same story, preserves each source and shows why a story ranks highly. I’ve implemented optional AI briefings. Live-model validation is next.
 
-![Six-month contribution calendar and featured repositories](./github-metrics.svg)
+[![Latest CraftPeep commit](https://img.shields.io/github/last-commit/kollol-dev/craftpeep?label=CraftPeep%20last%20commit&color=166960)](https://github.com/kollol-dev/craftpeep/commits)
 
-[Craftpeep](https://github.com/kollol-dev/craftpeep) · [FastAPI + MongoDB Docker boilerplate](https://github.com/kollol-dev/FastAPI-MongoDB-Docker-Boilerplate)
+</td></tr>
+<tr><td><a href="https://github.com/kollol-dev/portfolio"><img src="./assets/scene.svg" width="128" alt="3D portfolio repository" /></a></td><td>
+
+**[Interactive 3D portfolio](https://github.com/kollol-dev/portfolio)** · TypeScript / React Three Fiber
+
+A character hands the visitor an object for each chapter of my career. One content file drives the 3D scene, the accessible HTML and the site search.
+
+[![Portfolio stars](https://img.shields.io/github/stars/kollol-dev/portfolio?label=Portfolio%20stars&color=874865)](https://github.com/kollol-dev/portfolio/stargazers)
+
+</td></tr>
+<tr><td><a href="https://github.com/kollol-dev/LUBusTracker"><img src="./assets/map.svg" width="128" alt="Bus tracker repository" /></a></td><td>
+
+**[Leading University Bus Tracker](https://github.com/kollol-dev/LUBusTracker)** · Node.js / Socket.IO
+
+A live map I built so students could see where their bus was. The server pushes location updates directly to the map as the vehicle moves.
+
+</td></tr>
+</table>
+
+## Earlier engineering work
+
+| Team | What I built |
+| :--- | :--- |
+| **Dorik** · 2022–2023 | CMS features for publishers, including RSS feeds, memberships and client billing. Introducing Elasticsearch cut search query time by **30–35%**. |
+| **Syntaxive** · 2021–2022 | Real-time chat with Socket.IO and faster MySQL queries for Nuxt and AdonisJS applications. |
+| **Appifylab** · 2019–2020 | REST APIs shared by mobile apps and websites, backed by AdonisJS and MySQL. |
+
+## Technology stack
+
+![Python, TypeScript, JavaScript, Swift, React, Next.js, Vue, Nuxt, Three.js, Node.js, FastAPI, GraphQL, PostgreSQL, MySQL, MongoDB, Elasticsearch, Docker, AWS, Git and GitHub Actions](https://skillicons.dev/icons?i=py,ts,js,swift,react,nextjs,vue,nuxtjs,threejs,nodejs,fastapi,graphql,postgres,mysql,mongodb,elasticsearch,docker,aws,git,githubactions&perline=10)
+
+| Where I use it | Technologies |
+| :--- | :--- |
+| Data pipelines, graphs & search | Python, GDAL, SPARQL, virtual knowledge graphs, Elasticsearch |
+| Applied AI & native apps | Swift, Claude Messages API, structured model output |
+| Web interfaces | TypeScript, React, Next.js, Vue, Nuxt, React Three Fiber |
+| APIs & real-time services | Node.js, AdonisJS, FastAPI, GraphQL, REST, Socket.IO |
+| Storage & infrastructure | PostgreSQL, MySQL, MongoDB, Docker, AWS Lambda, GitHub Actions |
+
+## Get in touch
+
+> If you’re trying to make different datasets work together, or figuring out where AI fits in a product, I’d love to hear what you’re building.
+>
+> [![Message me on LinkedIn](https://img.shields.io/badge/LinkedIn-Message%20me-246b70?style=flat-square)](https://www.linkedin.com/in/kollol-dev)
+
+## GitHub activity
+
+![Contributions per week for the last twelve complete weeks](./assets/weekly.svg)
+
+![Five most common primary languages by number of public, non-fork repositories](./assets/languages.svg)
+
+<details>
+<summary>Six-month calendar and featured repositories</summary>
+
+![Six-month contribution calendar and featured public repositories](./github-metrics.svg)
+
+</details>

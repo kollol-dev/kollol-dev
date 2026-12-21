@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - '.github/workflows/metrics.yml'
+      - 'scripts/profile_charts.py'
 
 permissions:
   contents: write
@@ -27,3 +28,19 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugins_errors_fatal: yes
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Render activity and language charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_charts.py
+      - name: Save refreshed charts
+        run: |
+          git add assets/weekly.svg assets/languages.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh portfolio charts"
+            git push
+          fi
