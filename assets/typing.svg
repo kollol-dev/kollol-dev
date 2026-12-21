@@ -1,23 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 108" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 138" role="img" aria-labelledby="title">
   <title id="title">&gt; A Geek with a Vision driven by Curiosity. &gt; now: Trusted Data Sharing and Interoperability. &gt; into: Distributed AI Solutions. I build tools for asking better questions of data.</title>
   <style>
     text { fill: #713a59; }
     @media (prefers-color-scheme: dark) { text { fill: #ffc3b2; } }
-    @keyframes type { from { width: 0; } }
+    @keyframes first {
+      0%, 92%, 100% { width: 0; }
+      11%, 84% { width: var(--width); }
+    }
+    @keyframes second {
+      0%, 11%, 84%, 100% { width: 0; }
+      22%, 76% { width: var(--width); }
+    }
     @media (prefers-reduced-motion: no-preference) {
-      .reveal { animation: type 1s var(--steps) var(--delay) backwards; }
+      .mask { animation: var(--sequence) 12s steps(var(--chars), end) var(--delay) infinite backwards; }
     }
   </style>
-  <defs>
-    <clipPath id="line0"><rect class="reveal" width="430" height="108" style="--steps:steps(43,end);--delay:0.00s"/></clipPath>
-    <clipPath id="line1"><rect class="reveal" width="490" height="108" style="--steps:steps(49,end);--delay:1.05s"/></clipPath>
-    <clipPath id="line2"><rect class="reveal" width="330" height="108" style="--steps:steps(33,end);--delay:2.10s"/></clipPath>
-    <clipPath id="line3"><rect class="reveal" width="500" height="108" style="--steps:steps(50,end);--delay:3.15s"/></clipPath>
-  </defs>
-  <g font-family="ui-monospace,Menlo,monospace" font-size="17">
-    <text y="21" textLength="430" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">&gt; A Geek with a Vision driven by Curiosity.</text>
-    <text y="46" textLength="490" lengthAdjust="spacingAndGlyphs" clip-path="url(#line1)">&gt; now: Trusted Data Sharing and Interoperability.</text>
-    <text y="71" textLength="330" lengthAdjust="spacingAndGlyphs" clip-path="url(#line2)">&gt; into: Distributed AI Solutions.</text>
-    <text y="96" textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#line3)">I build tools for asking better questions of data.</text>
+  <g transform="translate(8 4)" font-family="ui-monospace,Menlo,monospace" font-size="17" style="--delay:0s">
+    <clipPath id="cell-0-0"><rect class="mask" width="220" height="58" style="--width:220px;--chars:22;--sequence:first"/></clipPath>
+    <text y="22" textLength="220" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-0-0)">&gt; A Geek with a Vision</text>
+    <clipPath id="cell-0-1"><rect class="mask" width="200" height="58" style="--width:200px;--chars:20;--sequence:second"/></clipPath>
+    <text y="44" textLength="200" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-0-1)">driven by Curiosity.</text>
+  </g>
+  <g transform="translate(326 4)" font-family="ui-monospace,Menlo,monospace" font-size="17" style="--delay:0.65s">
+    <clipPath id="cell-1-0"><rect class="mask" width="270" height="58" style="--width:270px;--chars:27;--sequence:first"/></clipPath>
+    <text y="22" textLength="270" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-1-0)">&gt; now: Trusted Data Sharing</text>
+    <clipPath id="cell-1-1"><rect class="mask" width="210" height="58" style="--width:210px;--chars:21;--sequence:second"/></clipPath>
+    <text y="44" textLength="210" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-1-1)">and Interoperability.</text>
+  </g>
+  <g transform="translate(8 70)" font-family="ui-monospace,Menlo,monospace" font-size="17" style="--delay:1.3s">
+    <clipPath id="cell-2-0"><rect class="mask" width="190" height="58" style="--width:190px;--chars:19;--sequence:first"/></clipPath>
+    <text y="22" textLength="190" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-2-0)">&gt; into: Distributed</text>
+    <clipPath id="cell-2-1"><rect class="mask" width="130" height="58" style="--width:130px;--chars:13;--sequence:second"/></clipPath>
+    <text y="44" textLength="130" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-2-1)">AI Solutions.</text>
+  </g>
+  <g transform="translate(326 70)" font-family="ui-monospace,Menlo,monospace" font-size="17" style="--delay:1.95s">
+    <clipPath id="cell-3-0"><rect class="mask" width="240" height="58" style="--width:240px;--chars:24;--sequence:first"/></clipPath>
+    <text y="22" textLength="240" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-3-0)">I build tools for asking</text>
+    <clipPath id="cell-3-1"><rect class="mask" width="250" height="58" style="--width:250px;--chars:25;--sequence:second"/></clipPath>
+    <text y="44" textLength="250" lengthAdjust="spacingAndGlyphs" clip-path="url(#cell-3-1)">better questions of data.</text>
   </g>
 </svg>

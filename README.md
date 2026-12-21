@@ -1,6 +1,6 @@
 <h1><img src="./assets/profile.svg" width="100%" alt="Kollol Chakraborty · Senior Software Engineer · Applied AI &amp; Semantic Web" /></h1>
 
-<img src="./assets/typing.svg" width="540" alt="A Geek with a Vision driven by Curiosity. Now: Trusted Data Sharing and Interoperability. Into: Distributed AI Solutions. I build tools for asking better questions of data." />
+<img src="./assets/typing.svg" width="100%" alt="A Geek with a Vision driven by Curiosity. Now: Trusted Data Sharing and Interoperability. Into: Distributed AI Solutions. I build tools for asking better questions of data." />
 
 ## Featured work
 
