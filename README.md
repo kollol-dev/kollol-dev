@@ -1,44 +1,61 @@
-# Kollol Chakraborty
+<h1><img src="./assets/profile.svg" width="100%" alt="Kollol Chakraborty · Senior Software Engineer · Applied AI &amp; Semantic Web" /></h1>
 
-**Senior Software Engineer · Applied AI & Semantic Web**
+I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. I like building tools that let people ask their own questions of the data. That thread runs through my work on knowledge graphs, search and, lately, a news reader that explains its rankings.
 
-I’ve spent 10 years building software, from a live bus map for my university to a platform for researchers working with disaster data. These days I work on two related questions. How do you make data from different organisations usable together? And when software ranks or summarises that data, how can someone trace the result back to its sources?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-245478?style=flat-square)](https://www.linkedin.com/in/kollol-dev) [![Email](https://img.shields.io/badge/Email-Get_in_touch-874944?style=flat-square)](mailto:kollol.work@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/kollol-dev) · [Email](mailto:kollol.work@gmail.com)
+## Featured work
 
-## Engineering work
+### Making disaster data queryable
 
-**Technovative Solutions · Senior Software Engineer · 2023–present**
+**Technovative Solutions** · Senior Software Engineer · 2023–present
 
-I built a platform that brings historical disaster records and incoming geospatial data into one database. An upload can be as large as 500 MB, so I stream files to cloud storage and queue decompression separately. Python and GDAL handle the geospatial transformations. On the other side of the pipeline, I connected the database to a virtual knowledge graph and built a query builder so researchers can explore relationships without writing SPARQL by hand.
+Researchers need to explore current geospatial observations alongside historical disaster records. I built the platform that brings both into one database, then connected it to a virtual knowledge graph. A query builder lets researchers follow relationships without having to write SPARQL.
 
-For Climate-Adapt4EOSC, I lead development of a pipeline that brings climate data from different sources together. I presented that work to our project partners at the Manchester General Assembly. [Project field report](https://technovativesolutions.co.uk/blog/news-8/climate-adapt4eosc-4th-general-assembly-manchester-159)
+| Ingest | Transform | Explore |
+| :--- | :--- | :--- |
+| Stream files up to **500 MB** to cloud storage. | Queue decompression and process GIS data with **Python and GDAL**. | Query the records through an **ontology-backed knowledge graph**. |
 
-**Dorik · Software Engineer · 2022–2023**
+I also lead pipeline development for **Climate-Adapt4EOSC**, bringing climate data from different organisations together. I presented the work at our Manchester General Assembly. [Read the project field report](https://technovativesolutions.co.uk/blog/news-8/climate-adapt4eosc-4th-general-assembly-manchester-159)
 
-I built the parts of a website builder that publishers use after their site goes live, including RSS feeds, sitemaps, membership management and client billing. Behind those features I worked on Node.js and MongoDB APIs and introduced Elasticsearch, cutting search query time by 30–35%.
+## Selected builds
 
-**Earlier work · Appifylab and Syntaxive · 2019–2022**
+<table>
+<tr><td><a href="https://github.com/kollol-dev/craftpeep"><img src="./assets/reader.svg" width="128" alt="CraftPeep repository" /></a></td><td>
 
-At Appifylab I built APIs shared by mobile apps and websites. At Syntaxive I developed real-time chat with Socket.IO and tuned MySQL queries for web applications built with Nuxt and AdonisJS.
+**[CraftPeep](https://github.com/kollol-dev/craftpeep)** · Swift / macOS
 
-## Selected public projects
+An offline news reader that groups coverage of the same story, preserves each source and shows why a story ranks highly. I’ve implemented optional AI briefings. Live-model validation is next.
 
-### CraftPeep
+</td></tr>
+<tr><td><a href="https://github.com/kollol-dev/portfolio"><img src="./assets/scene.svg" width="128" alt="3D portfolio repository" /></a></td><td>
 
-I built a local-first macOS reader for following technology and AI news. When several outlets cover one story, CraftPeep groups their reports, keeps each source visible and explains why the story ranks where it does. The reader works offline. I’m also developing optional model-generated summaries and daily briefings. Those integrations are implemented and still awaiting live-model validation. [Explore CraftPeep](https://github.com/kollol-dev/craftpeep)
+**[Interactive 3D portfolio](https://github.com/kollol-dev/portfolio)** · TypeScript / React Three Fiber
 
-### Interactive 3D portfolio
+A character hands the visitor an object for each chapter of my career. One content file drives the 3D scene, the accessible HTML and the site search.
 
-I paired a scroll-driven 3D scene with a portfolio you can read in plain HTML. As you move through the page, a character presents an object for each chapter. The scene, text and search all draw from the same content file, so editing a project updates every place it appears. Built with Next.js, TypeScript and React Three Fiber. [Explore the implementation](https://github.com/kollol-dev/portfolio)
+</td></tr>
+<tr><td><a href="https://github.com/kollol-dev/LUBusTracker"><img src="./assets/map.svg" width="128" alt="Bus tracker repository" /></a></td><td>
 
-### Leading University Bus Tracker
+**[Leading University Bus Tracker](https://github.com/kollol-dev/LUBusTracker)** · Node.js / Socket.IO
 
-I built this live map so students could check where the university bus was. A Node.js server pushes location updates over Socket.IO, and a Google Maps view shows the vehicle moving without a page refresh. [Explore the bus tracker](https://github.com/kollol-dev/LUBusTracker)
+A live map I built so students could see where their bus was. The server pushes location updates directly to the map as the vehicle moves.
 
-<details>
-<summary>GitHub activity</summary>
+</td></tr>
+</table>
+
+## Earlier engineering work
+
+| Team | What I built |
+| :--- | :--- |
+| **Dorik** · 2022–2023 | CMS features for publishers, including RSS feeds, memberships and client billing. Introducing Elasticsearch cut search query time by **30–35%**. |
+| **Syntaxive** · 2021–2022 | Real-time chat with Socket.IO and faster MySQL queries for Nuxt and AdonisJS applications. |
+| **Appifylab** · 2019–2020 | REST APIs shared by mobile apps and websites, backed by AdonisJS and MySQL. |
+
+## Toolkit
+
+![Python, TypeScript, Swift, Node.js, React, PostgreSQL, MongoDB and Docker](https://skillicons.dev/icons?i=py,ts,swift,nodejs,react,postgres,mongodb,docker&perline=8)
+
+## GitHub activity
 
 ![Six-month contribution calendar and featured public repositories](./github-metrics.svg)
-
-</details>
