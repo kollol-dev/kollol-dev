@@ -2,7 +2,7 @@
 
 I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. I like building tools that let people ask their own questions of the data. That thread runs through my work on knowledge graphs, search and, lately, a news reader that explains its rankings.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-245478?style=flat-square)](https://www.linkedin.com/in/kollol-dev) [![Email](https://img.shields.io/badge/Email-Get_in_touch-874944?style=flat-square)](mailto:kollol.work@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-246b70?style=flat-square)](https://www.linkedin.com/in/kollol-dev) [![Email](https://img.shields.io/badge/Email-Get_in_touch-904660?style=flat-square)](mailto:kollol.work@gmail.com)
 
 ## Featured work
 
@@ -58,4 +58,16 @@ A live map I built so students could see where their bus was. The server pushes 
 
 ## GitHub activity
 
+![Contributions per week for the last twelve complete weeks](./assets/weekly.svg)
+
+![Five most common primary languages by number of public, non-fork repositories](./assets/languages.svg)
+
+[![Latest CraftPeep commit](https://img.shields.io/github/last-commit/kollol-dev/craftpeep?label=CraftPeep%20last%20commit&color=166960)](https://github.com/kollol-dev/craftpeep/commits) · [![Portfolio stars](https://img.shields.io/github/stars/kollol-dev/portfolio?label=Portfolio%20stars&color=874865)](https://github.com/kollol-dev/portfolio/stargazers)
+
+<details>
+<summary>Six-month calendar and featured repositories</summary>
+
+
 ![Six-month contribution calendar and featured public repositories](./github-metrics.svg)
+
+</details>
