@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" role="img" aria-labelledby="title">
 <title id="title">Kollol Chakraborty — Senior Software Engineer, Applied AI and Semantic Web</title>
+<style>
+  @keyframes waterlight {
+    50% { transform: translateX(4px); opacity: .65; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .reflection { animation: waterlight 4.5s ease-in-out 1; }
+  }
+</style>
 <defs>
   <linearGradient id="sky" x1="0" x2="1" y1=".3" y2=".68"><stop stop-color="#201a39"/><stop offset=".42" stop-color="#39234c"/><stop offset=".72" stop-color="#a54d79"/><stop offset="1" stop-color="#ffa47d"/></linearGradient>
   <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2bd"/><stop offset="1" stop-color="#ff9c86"/></linearGradient>
@@ -15,7 +23,7 @@
 <circle cx="751" cy="128" r="68" fill="url(#sun)"/>
 <path d="M570 186h34v-15h13v12h7v-24h17v26h10v-39h20v34h9v-19h11v22h19v-42h20v39h9v-50h19v6h5v45h13v-28h17v30h11v-35h17v36h19v-24h14v25h30v16H570z" fill="#86526d"/>
 <path d="M0 200q122-13 248-2t244-1q113-8 212-4t256-9v86H0z" fill="url(#sea)"/>
-<path d="M621 206h125m12 0h45m-142 8h109m-46 9h95m-142 7h58m61 12h66m-141 9h25" fill="none" stroke="#eaa79a" opacity=".48" stroke-width="2"/>
+<path class="reflection" d="M621 206h125m12 0h45m-142 8h109m-46 9h95m-142 7h58m61 12h66m-141 9h25" fill="none" stroke="#eaa79a" opacity=".48" stroke-width="2"/>
 <use href="#palm" transform="translate(879 80) scale(1.22)"/><use href="#palm" transform="translate(937 105) scale(.88)"/>
 <path d="M814 192q72-14 146-12v15z" fill="#322340"/>
 <g font-family="Helvetica,Arial,sans-serif"><text x="42" y="77" font-size="23" fill="#ffd5bf">Senior Software Engineer</text>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 40" role="img" aria-labelledby="title">
+  <title id="title">I build tools for asking better questions of data.</title>
+  <style>
+    text { fill: #713a59; }
+    @media (prefers-color-scheme: dark) { text { fill: #ffc3b2; } }
+    @keyframes type { from { width: 0; } to { width: 500px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: type 2.8s steps(50, end) both; }
+    }
+  </style>
+  <defs><clipPath id="line"><rect class="reveal" width="500" height="40"/></clipPath></defs>
+  <text y="27" font-family="ui-monospace,Menlo,monospace" font-size="17"
+        textLength="500" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">I build tools for asking better questions of data.</text>
+</svg>

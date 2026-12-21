@@ -1,8 +1,8 @@
 <h1><img src="./assets/profile.svg" width="100%" alt="Kollol Chakraborty · Senior Software Engineer · Applied AI &amp; Semantic Web" /></h1>
 
-I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. I like building tools that let people ask their own questions of the data. That thread runs through my work on knowledge graphs, search and, lately, a news reader that explains its rankings.
+<img src="./assets/typing.svg" width="540" alt="I build tools for asking better questions of data." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-246b70?style=flat-square)](https://www.linkedin.com/in/kollol-dev) [![Email](https://img.shields.io/badge/Email-Get_in_touch-904660?style=flat-square)](mailto:kollol.work@gmail.com)
+I’ve spent **10 years building software**, from a live bus map for my university to a disaster-data platform for researchers. Lately I’ve been working on knowledge graphs for climate data and a news reader that shows where each story came from.
 
 ## Featured work
 
@@ -52,9 +52,23 @@ A live map I built so students could see where their bus was. The server pushes 
 | **Syntaxive** · 2021–2022 | Real-time chat with Socket.IO and faster MySQL queries for Nuxt and AdonisJS applications. |
 | **Appifylab** · 2019–2020 | REST APIs shared by mobile apps and websites, backed by AdonisJS and MySQL. |
 
-## Toolkit
+## Technology stack
 
 ![Python, TypeScript, Swift, Node.js, React, PostgreSQL, MongoDB and Docker](https://skillicons.dev/icons?i=py,ts,swift,nodejs,react,postgres,mongodb,docker&perline=8)
+
+| Where I use it | Technologies |
+| :--- | :--- |
+| Data pipelines, graphs & search | Python, GDAL, SPARQL, virtual knowledge graphs, Elasticsearch |
+| Applied AI & native apps | Swift, Claude Messages API, structured model output |
+| Web interfaces | TypeScript, React, Next.js, Vue, Nuxt, React Three Fiber |
+| APIs & real-time services | Node.js, AdonisJS, FastAPI, GraphQL, REST, Socket.IO |
+| Storage & infrastructure | PostgreSQL, MySQL, MongoDB, Docker, AWS Lambda, GitHub Actions |
+
+## Get in touch
+
+> If you’re trying to make different datasets work together, or figuring out where AI fits in a product, I’d love to hear what you’re building.
+>
+> **[Email me at kollol.work@gmail.com](mailto:kollol.work@gmail.com)** · [Find me on LinkedIn](https://www.linkedin.com/in/kollol-dev)
 
 ## GitHub activity
 
